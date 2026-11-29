@@ -1,5 +1,5 @@
 {
-    "ultimo_aggiornamento": "28/11/2026 03:06",
+    "ultimo_aggiornamento": "29/11/2026 01:53",
     "storico_mesi": {
         "2025-09": {
             "media_pun_attuale": 0.1122,
@@ -334,7 +334,8 @@
                 "25",
                 "26",
                 "27",
-                "28"
+                "28",
+                "29"
             ],
             "pun_giornaliero": [
                 0.2652,
@@ -363,7 +364,8 @@
                 0.2497,
                 0.2582,
                 0.2774,
-                0.2876
+                0.2876,
+                0.2206
             ],
             "psv_giornaliero": [
                 1.0969,
@@ -392,10 +394,11 @@
                 0.9914,
                 1.0024,
                 0.9665,
-                0.9779
+                0.9779,
+                0.8851
             ],
-            "media_pun_attuale": 0.25179,
-            "media_psv_attuale": 0.95538
+            "media_pun_attuale": 0.25067,
+            "media_psv_attuale": 0.95287
         }
     }
 }
